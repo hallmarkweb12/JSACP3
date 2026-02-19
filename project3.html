@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Displaying the Date, Using Math.random</h2>
+    <p id="date"></p>
+    <script>
+        //Displaying the Current Date
+        let today=new Date()
+
+        let day = today.getDate();
+        let month = today.getMonth() + 1;
+        let year = today.getFullYear();
+
+        //Writing Random Numbers
+        let a=Math.random()
+
+        //Writing numbers 1-10
+        let loop=""
+        for (let i=1 ; i<10 ; i++){
+            loop +="The number is " + i + "<br>"
+        }
+
+        //Result of the Date
+        document.getElementById("date").innerHTML = day + " / " + month + " / " + year;
+
+        //Result of the random number
+        document.write(a +"<br>");
+
+        //Result of the loop
+        document.write(loop);
+
+        //Result of the random number
+        document.write("The Random value is " + Math.floor(Math.random() * 19))
+    </script>
+</body>
+</html>
